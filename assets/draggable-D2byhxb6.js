@@ -1,4 +1,4 @@
-import{G as Rt,aj as Yt,H as ct}from"./vue-vendor-CwaQD_xb.js";/*!
+import{G as Rt,aj as Yt,H as ct}from"./vue-vendor-KwdYl0oC.js";/*!
   * vue-draggable-next v2.2.0
   * (c) 2023 Anish George
   * @license MIT
