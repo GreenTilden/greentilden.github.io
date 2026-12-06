@@ -134,7 +134,6 @@
       <div 
         v-else
         class="task-list vertical"
-        ref="mobileTaskList"
       >
         <TransitionGroup name="task-list-mobile" tag="div" class="task-items-mobile">
           <div 
@@ -275,7 +274,6 @@ const props = withDefaults(defineProps<Props>(), {
 
 // Refs
 const taskContainer = ref<HTMLElement | null>(null)
-const mobileTaskList = ref<HTMLElement | null>(null)
 const isMobile = ref(false)
 const viewMode = ref<'grid' | 'list'>('grid')
 const selectedTaskId = ref<string | null>(null)

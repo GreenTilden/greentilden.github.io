@@ -188,7 +188,7 @@
       <div v-if="selectedInstrument && dataHistory.length > 0" class="data-visualization">
         <h4>Real-time Monitoring</h4>
         <div class="chart-container">
-          <canvas ref="chartCanvas"></canvas>
+          <canvas></canvas>
         </div>
       </div>
 
@@ -277,7 +277,6 @@ const selectedMethod = ref<string>('')
 const eventLog = ref<EventLogEntry[]>([])
 const dataHistory = ref<DataPoint[]>([])
 // const chartInstance = ref<any>(null) // Removed unused variable
-const chartCanvas = ref<HTMLCanvasElement | null>(null)
 
 // Control values
 const controlValues = reactive<ControlValues>({
